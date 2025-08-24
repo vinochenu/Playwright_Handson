@@ -1,0 +1,13 @@
+{
+  "include": ["src/**/*.ts", "cucumber.ts"],
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "commonjs",
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "outDir": "dist",
+    "moduleResolution": "node",
+    "types": ["node"]
+  }
+}
